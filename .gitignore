@@ -1,0 +1,17 @@
+# Shared-task outputs (blind-test predictions are not published)
+prediction
+prediction.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Secrets
+.env
+*.token
